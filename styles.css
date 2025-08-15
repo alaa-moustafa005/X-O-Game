@@ -1,0 +1,40 @@
+.game{
+    text-align: center;
+    font-family: system-ui;
+    color: white;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 100px); 
+    gap: 2px; 
+    width: fit-content;
+}
+
+.title{
+    background-image:linear-gradient(45deg, #FF69B4 0%, #FF1493 100%);
+    padding: 5px 0;
+    margin: 5px 0;
+    
+    grid-column: 1 / -1; 
+}
+span{
+color: #FFD700;
+}
+.square{
+    width: 100px;
+    height: 100px;
+    background-image:linear-gradient(45deg, #FF69B4 0%, #FF1493 100%) ;
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white; 
+    cursor: pointer;
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.square:hover{
+    background:#000;
+    transform: scale(1.05);
+}
